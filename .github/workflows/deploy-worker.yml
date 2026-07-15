@@ -28,7 +28,9 @@ on:
 #   WORKER_NAME           - Worker 名称（默认 cloudflare-imgbed，手动触发时可在界面覆盖）
 #   WORKER_VARS           - JSON 格式的业务环境变量（非必要不建议配置，
 #                           部署完成后请在管理面板中配置所有设置）
-
+env:
+  ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: 'true'
+  
 jobs:
   deploy:
     runs-on: ubuntu-latest
